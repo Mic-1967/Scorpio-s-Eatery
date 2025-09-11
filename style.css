@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+/* Style.css */
+
+/*---Selectors---*/
+nav ul > li {  /* Child Selector */
+    display: inline;
+    margin-right: 20px;
+}
+
+h2 + p { /* Sibling Selector */
+    color: darkred;
+}
+
+a[href^="http"] { /* Attribute Selector */
+    color: green;
+}
+/*---Pseudo-classes---*/
+a:hover {          
+    text-decoration: underline;     
+}
+
+input:focus {          
+    border:  2px solid blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+/*---Structural selectors---*/
+ul li:first-child {
+    font-weight: bold;
+}
+
+p:first-of-type {
+    font-size: 1.2em;   
+
+}
+/*---Pseudo-elements---*/
+h2::before {    
+    content : "🍕 ";    
+    font-weight: bold;
+}
+
+input:focus {
+    border: 2px solid blue;
+}
